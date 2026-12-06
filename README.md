@@ -118,7 +118,8 @@ python tests/verify_environment_lighting.py
 pptx-native-skill/
 ├── SKILL.md                    # Agent skill entrypoint & workflow specification
 ├── components/                 # Reusable layouts, themes, Morph patterns, QA & COM ops
-│   ├── INDEX.md                # Full component catalog with visual previews
+│   ├── INDEX.md                # Compact component catalog with visual previews
+│   ├── SIGNATURES.md           # AST-extracted public API signatures (saves agent context)
 │   ├── deck_theme.py           # 4 curated themes + native slide-master sync
 │   ├── qa_check.py             # Editability, media, glyph, animation & Morph auditor
 │   └── animation_samples/      # Verified editable animation & Morph .pptx samples

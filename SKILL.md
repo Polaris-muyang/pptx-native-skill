@@ -41,7 +41,9 @@ Before generating artwork or writing slide code, lock a concrete 6-line brief so
 6. **Signature techniques (pick 1–2 max)**: Choose at most 1–2 hero visual/motion devices for the deck (e.g. frosted glass cards + parallax Morph, or geometric collage + knockout divider), keeping data/content slides clean with generous breathing room.
 
 ### Step 1 — Plan Visual System & Pick Verified Components
-Use the [design principles](components/DESIGN_PRINCIPLES.md) and the [component registry](components/INDEX.md#1-layout-components-registry) to turn the Step 0 brief into a slide plan. Choose `KEYNOTE_OBSIDIAN`, `EXECUTIVE_SLATE_LIGHT`, `CULTURAL_XUAN_WARM`, or `ACADEMIC_MINIMAL` from [the theme module](components/deck_theme.py). Pass it as `theme=` and run `apply_deck_theme_to_presentation(prs, theme)` to apply the native master palette and Latin/CJK fonts.
+Use the [design principles](components/DESIGN_PRINCIPLES.md) and the [component registry](components/INDEX.md#1-layout-components-registry) to turn the Step 0 brief into a slide plan. Start from `KEYNOTE_OBSIDIAN`, `EXECUTIVE_SLATE_LIGHT`, `CULTURAL_XUAN_WARM`, or `ACADEMIC_MINIMAL` in [the theme module](components/deck_theme.py), adapting the `DeckTheme` palette and fonts to match the client's brand or topic when appropriate. Pass it as `theme=` and run `apply_deck_theme_to_presentation(prs, theme)` to sync the native slide master.
+
+> **Context hygiene**: Look up exact function signatures and defaults in [`components/SIGNATURES.md`](components/SIGNATURES.md) — do **not** read full `.py` source files (`ooxml_visual_kit.py`, `ooxml_motion_kit.py`, `data_viz_layouts.py`, etc.) unless debugging a traceback. When picking stock images from a large JSON catalog, filter by `category`/`tone` via a 1-line Python command instead of reading the entire JSON file.
 
 #### S-Tier (default automatic selection)
 
