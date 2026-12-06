@@ -1,0 +1,646 @@
+{
+  "01_basic_entrance_exit_emphasis": {
+    "pptx": "01_basic_entrance_exit_emphasis.pptx",
+    "powerpoint_version": "16.0",
+    "powerpoint_build": "20625",
+    "slide_count": 1,
+    "slides": [
+      {
+        "slide_index": 1,
+        "shape_count": 13,
+        "transition_effect": 0,
+        "transition_duration_s": 2,
+        "main_seq_count": 10,
+        "main_effects": [
+          {
+            "index": 1,
+            "shape": "Sample1Title",
+            "effect_type": 39,
+            "is_exit": false,
+            "trigger_type": 2,
+            "duration_s": 0.45
+          },
+          {
+            "index": 2,
+            "shape": "AnimCard_1",
+            "effect_type": 10,
+            "is_exit": false,
+            "trigger_type": 3,
+            "duration_s": 0.48
+          },
+          {
+            "index": 3,
+            "shape": "AnimCard_2",
+            "effect_type": 2,
+            "is_exit": false,
+            "trigger_type": 3,
+            "duration_s": 0.48
+          },
+          {
+            "index": 4,
+            "shape": "AnimCard_3",
+            "effect_type": 22,
+            "is_exit": false,
+            "trigger_type": 3,
+            "duration_s": 0.48
+          },
+          {
+            "index": 5,
+            "shape": "AnimCard_4",
+            "effect_type": 48,
+            "is_exit": false,
+            "trigger_type": 3,
+            "duration_s": 0.48
+          },
+          {
+            "index": 6,
+            "shape": "EmphasisPulseBadge",
+            "effect_type": 75,
+            "is_exit": false,
+            "trigger_type": 1,
+            "duration_s": 0.55
+          },
+          {
+            "index": 7,
+            "shape": "ExitFadeOutBadge",
+            "effect_type": 10,
+            "is_exit": true,
+            "trigger_type": 3,
+            "duration_s": 0.551
+          },
+          {
+            "index": 8,
+            "shape": "ByParagraphList",
+            "effect_type": 39,
+            "is_exit": false,
+            "trigger_type": 1,
+            "duration_s": 0.42
+          },
+          {
+            "index": 9,
+            "shape": "ByParagraphList",
+            "effect_type": 39,
+            "is_exit": false,
+            "trigger_type": 3,
+            "duration_s": 0.42
+          },
+          {
+            "index": 10,
+            "shape": "ByParagraphList",
+            "effect_type": 39,
+            "is_exit": false,
+            "trigger_type": 3,
+            "duration_s": 0.42
+          }
+        ],
+        "interactive_seq_count": 0,
+        "interactive_sequences": []
+      }
+    ]
+  },
+  "02_motion_path_and_multi_sync": {
+    "pptx": "02_motion_path_and_multi_sync.pptx",
+    "powerpoint_version": "16.0",
+    "powerpoint_build": "20625",
+    "slide_count": 1,
+    "slides": [
+      {
+        "slide_index": 1,
+        "shape_count": 9,
+        "transition_effect": 0,
+        "transition_duration_s": 2,
+        "main_seq_count": 4,
+        "main_effects": [
+          {
+            "index": 1,
+            "shape": "BezierOrbitNode",
+            "effect_type": 0,
+            "is_exit": false,
+            "trigger_type": 2,
+            "duration_s": 2.2
+          },
+          {
+            "index": 2,
+            "shape": "SyncMilestone_1",
+            "effect_type": 48,
+            "is_exit": false,
+            "trigger_type": 2,
+            "duration_s": 0.42
+          },
+          {
+            "index": 3,
+            "shape": "SyncMilestone_2",
+            "effect_type": 48,
+            "is_exit": false,
+            "trigger_type": 2,
+            "duration_s": 0.42
+          },
+          {
+            "index": 4,
+            "shape": "SyncMilestone_3",
+            "effect_type": 48,
+            "is_exit": false,
+            "trigger_type": 2,
+            "duration_s": 0.42
+          }
+        ],
+        "interactive_seq_count": 0,
+        "interactive_sequences": []
+      }
+    ]
+  },
+  "03_click_trigger_answer_reveal": {
+    "pptx": "03_click_trigger_answer_reveal.pptx",
+    "powerpoint_version": "16.0",
+    "powerpoint_build": "20625",
+    "slide_count": 1,
+    "slides": [
+      {
+        "slide_index": 1,
+        "shape_count": 34,
+        "transition_effect": 0,
+        "transition_duration_s": 2,
+        "main_seq_count": 0,
+        "main_effects": [],
+        "interactive_seq_count": 5,
+        "interactive_sequences": [
+          {
+            "seq_index": 1,
+            "count": 2,
+            "effects": [
+              {
+                "index": 1,
+                "trigger_shape": "OptionTrigger_A",
+                "target_shape": "OptionCard_A",
+                "effect_type": 75,
+                "is_exit": false,
+                "trigger_type": 4,
+                "duration_s": 0.32
+              },
+              {
+                "index": 2,
+                "trigger_shape": "OptionTrigger_A",
+                "target_shape": "FeedbackBadge_A",
+                "effect_type": 10,
+                "is_exit": false,
+                "trigger_type": 4,
+                "duration_s": 0.28
+              }
+            ]
+          },
+          {
+            "seq_index": 2,
+            "count": 3,
+            "effects": [
+              {
+                "index": 1,
+                "trigger_shape": "OptionTrigger_B",
+                "target_shape": "FeedbackBadge_B",
+                "effect_type": 48,
+                "is_exit": false,
+                "trigger_type": 4,
+                "duration_s": 0.36
+              },
+              {
+                "index": 2,
+                "trigger_shape": "OptionTrigger_B",
+                "target_shape": "AnswerExplanationCard",
+                "effect_type": 39,
+                "is_exit": false,
+                "trigger_type": 4,
+                "duration_s": 0.48
+              },
+              {
+                "index": 3,
+                "trigger_shape": "OptionTrigger_B",
+                "target_shape": "AnswerExplanationText",
+                "effect_type": 10,
+                "is_exit": false,
+                "trigger_type": 4,
+                "duration_s": 0.48
+              }
+            ]
+          },
+          {
+            "seq_index": 3,
+            "count": 2,
+            "effects": [
+              {
+                "index": 1,
+                "trigger_shape": "OptionTrigger_C",
+                "target_shape": "OptionCard_C",
+                "effect_type": 75,
+                "is_exit": false,
+                "trigger_type": 4,
+                "duration_s": 0.32
+              },
+              {
+                "index": 2,
+                "trigger_shape": "OptionTrigger_C",
+                "target_shape": "FeedbackBadge_C",
+                "effect_type": 10,
+                "is_exit": false,
+                "trigger_type": 4,
+                "duration_s": 0.28
+              }
+            ]
+          },
+          {
+            "seq_index": 4,
+            "count": 2,
+            "effects": [
+              {
+                "index": 1,
+                "trigger_shape": "OptionTrigger_D",
+                "target_shape": "OptionCard_D",
+                "effect_type": 75,
+                "is_exit": false,
+                "trigger_type": 4,
+                "duration_s": 0.32
+              },
+              {
+                "index": 2,
+                "trigger_shape": "OptionTrigger_D",
+                "target_shape": "FeedbackBadge_D",
+                "effect_type": 10,
+                "is_exit": false,
+                "trigger_type": 4,
+                "duration_s": 0.28
+              }
+            ]
+          },
+          {
+            "seq_index": 5,
+            "count": 3,
+            "effects": [
+              {
+                "index": 1,
+                "trigger_shape": "RevealAnswerTrigger",
+                "target_shape": "FeedbackBadge_B",
+                "effect_type": 48,
+                "is_exit": false,
+                "trigger_type": 4,
+                "duration_s": 0.36
+              },
+              {
+                "index": 2,
+                "trigger_shape": "RevealAnswerTrigger",
+                "target_shape": "AnswerExplanationCard",
+                "effect_type": 39,
+                "is_exit": false,
+                "trigger_type": 4,
+                "duration_s": 0.48
+              },
+              {
+                "index": 3,
+                "trigger_shape": "RevealAnswerTrigger",
+                "target_shape": "AnswerExplanationText",
+                "effect_type": 10,
+                "is_exit": false,
+                "trigger_type": 4,
+                "duration_s": 0.48
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "04_hanzi_stroke_order": {
+    "pptx": "04_hanzi_stroke_order.pptx",
+    "powerpoint_version": "16.0",
+    "powerpoint_build": "20625",
+    "slide_count": 2,
+    "slides": [
+      {
+        "slide_index": 1,
+        "shape_count": 33,
+        "transition_effect": 0,
+        "transition_duration_s": 2,
+        "main_seq_count": 0,
+        "main_effects": [],
+        "interactive_seq_count": 1,
+        "interactive_sequences": [
+          {
+            "seq_index": 1,
+            "count": 5,
+            "effects": [
+              {
+                "index": 1,
+                "trigger_shape": "PlayStrokeTrigger",
+                "target_shape": "HanziStroke_1_第1笔",
+                "effect_type": 22,
+                "is_exit": false,
+                "trigger_type": 4,
+                "duration_s": 0.45
+              },
+              {
+                "index": 2,
+                "trigger_shape": "PlayStrokeTrigger",
+                "target_shape": "HanziStroke_2_第2笔",
+                "effect_type": 22,
+                "is_exit": false,
+                "trigger_type": 4,
+                "duration_s": 0.45
+              },
+              {
+                "index": 3,
+                "trigger_shape": "PlayStrokeTrigger",
+                "target_shape": "HanziStroke_3_第3笔",
+                "effect_type": 22,
+                "is_exit": false,
+                "trigger_type": 4,
+                "duration_s": 0.45
+              },
+              {
+                "index": 4,
+                "trigger_shape": "PlayStrokeTrigger",
+                "target_shape": "HanziStroke_4_第4笔",
+                "effect_type": 22,
+                "is_exit": false,
+                "trigger_type": 4,
+                "duration_s": 0.45
+              },
+              {
+                "index": 5,
+                "trigger_shape": "PlayStrokeTrigger",
+                "target_shape": "HanziStroke_5_第5笔",
+                "effect_type": 22,
+                "is_exit": false,
+                "trigger_type": 4,
+                "duration_s": 0.45
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "slide_index": 2,
+        "shape_count": 29,
+        "transition_effect": 3849,
+        "transition_duration_s": 0.55,
+        "main_seq_count": 0,
+        "main_effects": [],
+        "interactive_seq_count": 1,
+        "interactive_sequences": [
+          {
+            "seq_index": 1,
+            "count": 4,
+            "effects": [
+              {
+                "index": 1,
+                "trigger_shape": "PlayStrokeTrigger",
+                "target_shape": "HanziStroke_1_竖钩",
+                "effect_type": 22,
+                "is_exit": false,
+                "trigger_type": 4,
+                "duration_s": 0.45
+              },
+              {
+                "index": 2,
+                "trigger_shape": "PlayStrokeTrigger",
+                "target_shape": "HanziStroke_2_横撇",
+                "effect_type": 22,
+                "is_exit": false,
+                "trigger_type": 4,
+                "duration_s": 0.45
+              },
+              {
+                "index": 3,
+                "trigger_shape": "PlayStrokeTrigger",
+                "target_shape": "HanziStroke_3_撇",
+                "effect_type": 22,
+                "is_exit": false,
+                "trigger_type": 4,
+                "duration_s": 0.45
+              },
+              {
+                "index": 4,
+                "trigger_shape": "PlayStrokeTrigger",
+                "target_shape": "HanziStroke_4_捺",
+                "effect_type": 22,
+                "is_exit": false,
+                "trigger_type": 4,
+                "duration_s": 0.45
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "05_morph_shape_and_story_scene": {
+    "pptx": "05_morph_shape_and_story_scene.pptx",
+    "powerpoint_version": "16.0",
+    "powerpoint_build": "20625",
+    "slide_count": 3,
+    "slides": [
+      {
+        "slide_index": 1,
+        "shape_count": 6,
+        "transition_effect": 0,
+        "transition_duration_s": 2,
+        "main_seq_count": 3,
+        "main_effects": [
+          {
+            "index": 1,
+            "shape": "StoryTitle_1",
+            "effect_type": 39,
+            "is_exit": false,
+            "trigger_type": 2,
+            "duration_s": 0.55
+          },
+          {
+            "index": 2,
+            "shape": "StorySub_1",
+            "effect_type": 10,
+            "is_exit": false,
+            "trigger_type": 2,
+            "duration_s": 0.55
+          },
+          {
+            "index": 3,
+            "shape": "StoryComet",
+            "effect_type": 0,
+            "is_exit": false,
+            "trigger_type": 2,
+            "duration_s": 1.6
+          }
+        ],
+        "interactive_seq_count": 0,
+        "interactive_sequences": []
+      },
+      {
+        "slide_index": 2,
+        "shape_count": 6,
+        "transition_effect": 3954,
+        "transition_duration_s": 0.9,
+        "main_seq_count": 0,
+        "main_effects": [],
+        "interactive_seq_count": 0,
+        "interactive_sequences": []
+      },
+      {
+        "slide_index": 3,
+        "shape_count": 5,
+        "transition_effect": 3954,
+        "transition_duration_s": 0.9,
+        "main_seq_count": 2,
+        "main_effects": [
+          {
+            "index": 1,
+            "shape": "StoryTitle_3",
+            "effect_type": 48,
+            "is_exit": false,
+            "trigger_type": 2,
+            "duration_s": 0.48
+          },
+          {
+            "index": 2,
+            "shape": "StorySub_3",
+            "effect_type": 10,
+            "is_exit": false,
+            "trigger_type": 3,
+            "duration_s": 0.42
+          }
+        ],
+        "interactive_seq_count": 0,
+        "interactive_sequences": []
+      }
+    ]
+  },
+  "06_auto_choreographed_business": {
+    "pptx": "06_auto_choreographed_business.pptx",
+    "powerpoint_version": "16.0",
+    "powerpoint_build": "20625",
+    "slide_count": 2,
+    "slides": [
+      {
+        "slide_index": 1,
+        "shape_count": 21,
+        "transition_effect": 3849,
+        "transition_duration_s": 0.65,
+        "main_seq_count": 7,
+        "main_effects": [
+          {
+            "index": 1,
+            "shape": "BentoEyebrow",
+            "effect_type": 10,
+            "is_exit": false,
+            "trigger_type": 2,
+            "duration_s": 0.42
+          },
+          {
+            "index": 2,
+            "shape": "BentoTitle",
+            "effect_type": 10,
+            "is_exit": false,
+            "trigger_type": 2,
+            "duration_s": 0.42
+          },
+          {
+            "index": 3,
+            "shape": "BentoHeroCard",
+            "effect_type": 39,
+            "is_exit": false,
+            "trigger_type": 2,
+            "duration_s": 0.48
+          },
+          {
+            "index": 4,
+            "shape": "BentoHeroTag",
+            "effect_type": 39,
+            "is_exit": false,
+            "trigger_type": 2,
+            "duration_s": 0.48
+          },
+          {
+            "index": 5,
+            "shape": "BentoSubCard_1",
+            "effect_type": 39,
+            "is_exit": false,
+            "trigger_type": 2,
+            "duration_s": 0.42
+          },
+          {
+            "index": 6,
+            "shape": "BentoSubCard_2",
+            "effect_type": 39,
+            "is_exit": false,
+            "trigger_type": 2,
+            "duration_s": 0.42
+          },
+          {
+            "index": 7,
+            "shape": "BentoSubCard_3",
+            "effect_type": 39,
+            "is_exit": false,
+            "trigger_type": 2,
+            "duration_s": 0.42
+          }
+        ],
+        "interactive_seq_count": 0,
+        "interactive_sequences": []
+      },
+      {
+        "slide_index": 2,
+        "shape_count": 20,
+        "transition_effect": 3853,
+        "transition_duration_s": 0.65,
+        "main_seq_count": 6,
+        "main_effects": [
+          {
+            "index": 1,
+            "shape": "ChartEyebrow",
+            "effect_type": 10,
+            "is_exit": false,
+            "trigger_type": 2,
+            "duration_s": 0.42
+          },
+          {
+            "index": 2,
+            "shape": "ChartTitle",
+            "effect_type": 10,
+            "is_exit": false,
+            "trigger_type": 2,
+            "duration_s": 0.42
+          },
+          {
+            "index": 3,
+            "shape": "NativeDataChart",
+            "effect_type": 10,
+            "is_exit": false,
+            "trigger_type": 2,
+            "duration_s": 0.48
+          },
+          {
+            "index": 4,
+            "shape": "InsightCard_1",
+            "effect_type": 39,
+            "is_exit": false,
+            "trigger_type": 2,
+            "duration_s": 0.42
+          },
+          {
+            "index": 5,
+            "shape": "InsightCard_2",
+            "effect_type": 39,
+            "is_exit": false,
+            "trigger_type": 2,
+            "duration_s": 0.42
+          },
+          {
+            "index": 6,
+            "shape": "InsightCard_3",
+            "effect_type": 39,
+            "is_exit": false,
+            "trigger_type": 2,
+            "duration_s": 0.42
+          }
+        ],
+        "interactive_seq_count": 0,
+        "interactive_sequences": []
+      }
+    ]
+  }
+}

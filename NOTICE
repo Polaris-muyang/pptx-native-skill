@@ -1,0 +1,59 @@
+pptx-native-skill
+Copyright 2026 Polaris-muyang
+
+This project is licensed under the Apache License, Version 2.0 (see LICENSE.txt).
+
+===============================================================================
+Upstream Attribution & Third-Party Notices
+===============================================================================
+
+1. OOXML Validation & Office Scaffolding Baseline
+   Portions of `scripts/office/` (including `validate.py`, `soffice.py`,
+   `validators/`, `helpers/`), `scripts/add_slide.py`, `scripts/clean.py`,
+   `scripts/thumbnail.py`, `scripts/slide_text.py`, `scripts/apply_theme.js`,
+   the Route 2 notes in `references/pptxgenjs-guide.md` (adapted from upstream
+   `SKILL.md`), and `LICENSE.txt` are derived from the Apache-2.0-licensed
+   `skills/pptx` tree in `anthropics/skills` at commit
+   `6e83444ffacecd38b93d1be8381967de84a427f6` (2026-12-01):
+   https://github.com/anthropics/skills/tree/6e83444ffacecd38b93d1be8381967de84a427f6/skills/pptx
+
+   Modified upstream files include `scripts/thumbnail.py`,
+   `scripts/office/soffice.py`, and `scripts/office/helpers/__init__.py`.
+   This repository is derived exclusively from the revision referenced above
+   and retains the Apache License, Version 2.0.
+
+2. OOXML Schema Definitions (`scripts/office/schemas/`)
+   The bundled `.xsd` validation schemas originate from ISO/IEC 29500-4:2016,
+   ECMA-376 Open Packaging Conventions, Markup Compatibility and Extensibility,
+   and Microsoft Office Open XML extension specifications, as carried from the
+   Apache-2.0 upstream baseline for offline package validation.
+
+3. Original Additions in `pptx-native-skill`
+   The native DrawingML visual engine (`scripts/ooxml_visual_kit.py`),
+   animation/Morph engine (`scripts/ooxml_motion_kit.py`), Windows PowerPoint
+   COM automation & verification layer (`scripts/office/powerpoint.py`,
+   `components/com_boolean_ops.py`, `components/verify_animations_com.py`),
+   reusable layout/theme/motion component library (`components/`), CJK font
+   metrics (`scripts/office/fonts.py`), environment diagnostics (`scripts/doctor.py`),
+   deck QA & split/merge tooling (`components/qa_check.py`, `scripts/split_merge.py`,
+   `scripts/unpack.py`, `scripts/repack.py`, `scripts/verify_deck.py`),
+   verification test suite (`tests/`), and runnable showcase builders (`examples/`)
+   are original work added on top of the baseline.
+
+4. Bundled Example Fixtures, Previews & Runtime External Data
+   - `docs/showcase/*.jpg`, `components/previews/*.jpg`, and
+     `components/animation_samples/previews/*.png` are rendered preview exports
+     of presentations built by this repository's scripts using synthetic /
+     AI-generated demonstration imagery created for these test decks (no
+     third-party stock photography files are redistributed in this repository).
+   - `examples/assets/` (`industrial_camera/`, `machine_vision_qc/`,
+     `water_filter_guide/`) contains synthetic/AI-generated fixture images
+     authored specifically to make the layout, cutout, and Morph example scripts
+     reproducible out of the box; these fixture files are distributed under this
+     repository's Apache-2.0 license.
+   - `examples/showcases/q4_ai_qa_expansion.pptx` was built by this repository
+     using native OOXML shapes, live charts, tables, editable text, and a single
+     synthetic/generated image asset (`ppt/media/image1.png`).
+   - `components/interactive_courseware.py` (optional/deprecated stroke-order
+     helper) can fetch `hanzi-writer-data@2.0` (MIT License) from jsDelivr at
+     runtime; no `hanzi-writer-data` files are bundled in this repository.

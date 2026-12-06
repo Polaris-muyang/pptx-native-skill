@@ -1,0 +1,10 @@
+# Core Python dependencies (checked by scripts/doctor.py)
+python-pptx>=1.0.0
+Pillow>=10.0.0
+lxml>=5.0.0
+defusedxml>=0.7.1
+numpy>=1.26.0
+fonttools>=4.50.0
+
+# Optional: enables automatic image subject/edge helpers in ooxml_visual_kit.py
+# opencv-python>=4.9.0

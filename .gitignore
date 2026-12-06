@@ -1,0 +1,12 @@
+﻿__pycache__/
+*.pyc
+*.pyo
+*.tmp.pptx
+.env
+.DS_Store
+.venv/
+venv/
+/examples/output/
+/tests/output/
+/.test-output/
+/previews/
