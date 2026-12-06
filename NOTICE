@@ -60,10 +60,9 @@ Upstream Attribution & Third-Party Notices
      * Declan Sun — https://unsplash.com/photos/cafe-muji-coffee-cups-stacked-on-espresso-machine-ZSp4n-hWM_k
      * Mustafa Sheikhmouss — https://unsplash.com/photos/cafe-tables-with-woven-chairs-TzBFk5nzAKY
    - `components/previews/*.jpg` and
-     `components/animation_samples/previews/*.png` are rendered contact-sheet
-     previews of component tests in this repository (visual fixtures used only
-     for component documentation; no standalone third-party stock files are
-     bundled).
+     `components/animation_samples/previews/*.png` are rendered previews of
+     component tests built exclusively with native OOXML shapes/charts and
+     synthetic/AI-generated fixture imagery created for this repository.
    - `examples/assets/` (`industrial_camera/`, `machine_vision_qc/`,
      `water_filter_guide/`) contains synthetic/AI-generated fixture images
      authored specifically to make the layout, cutout, and Morph example scripts

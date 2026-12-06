@@ -22,28 +22,28 @@ All components below produce **100% PowerPoint-native, independently editable** 
 | `comparison_columns` | S | `render_comparison_columns_slide()` | 2–3 option comparisons with recommended badge & accent border | [Preview](previews/comparison_columns.jpg) |
 | `closing_summary` | S | `render_closing_summary_slide()` | 1–3 numbered takeaways + CTA (`summary_cta`) or minimal Q&A | [Preview](previews/closing_summary.jpg) |
 | `step_reveal_flow` | S | `render_step_reveal_flow()` | 2–5 step click-revealed processes / SOPs / pipelines | [Preview](previews/step_reveal_flow.jpg) |
-| `frosted_step_curtain_divider` | S | `render_frosted_step_curtain_divider()` | Airy photo-anchored chapter divider with staggered frosted curtains | [Preview](previews/frosted_step_curtain_divider.jpg) |
+| `frosted_step_curtain_divider` | S | `render_frosted_step_curtain_divider()` | Airy photo-anchored chapter divider with staggered frosted curtains | — |
 | `static_image_compositions` | S / A | `render_editorial_mask_slide()` (S), `render_gradient_field_slide()` (S), `render_layered_cutout_slide()` (A) | Asymmetric masked photo, macro scrim+color field, or layered cutout | [Preview](previews/static_image_compositions.jpg) |
 | `auto_choreographer` | S | `auto_choreograph_slide()` | Automatic restrained entrances & transitions (≤7 elements/slide) | [Sample](animation_samples/06_auto_choreographed_business.pptx) |
 | `studio_product_hero` | A | `render_studio_product_hero()`, `render_baseline_product_cover()` | Dark-studio hardware hero cover with dual rim lights & cutout | [Preview](previews/studio_product_hero.jpg) |
 | `glassmorphism_showcase` | A | `render_glassmorphism_showcase_slide()` | Frosted glass cards (`split_hero` / `dual_cards`) over luminous scenes | [Preview](previews/glassmorphism_showcase.jpg) |
-| `geometric_collage` | A | `render_geometric_collage_slide()` | Replaceable polygon mosaics (`pattern="triangle_x"\|"hex_cluster"`) | [Tri-X](previews/geometric_collage_triangle_x.jpg) · [Hex](previews/geometric_collage_hex_cluster.jpg) |
+| `geometric_collage` | A | `render_geometric_collage_slide()` | Replaceable polygon mosaics (`pattern="triangle_x"\|"hex_cluster"`) | — |
 | `magazine_interleave` | A | `render_magazine_interleave_slide()` | Swiss 12×6 grid poster sandwiching cutout between solid/hollow text | [Preview](previews/magazine_interleave.jpg) |
 | `gradient_mask_text_knockout` | A | `render_gradient_mask_text_knockout()` + `apply_boolean_ops()` | Photographic cover w/ PowerPoint COM subtracted text knockout | [Light](previews/gradient_mask_knockout_light.jpg) · [Dark](previews/gradient_mask_knockout_dark.jpg) |
-| `giant_number_split_divider` | A | `render_giant_number_split_divider()` + `apply_boolean_ops()` | Giant overflowing chapter digit split via PowerPoint COM | [Preview](previews/giant_number_split_divider.jpg) |
-| `diagonal_cutout_text_divider` | A | `render_diagonal_cutout_text_divider()` + `apply_boolean_ops()` | Diagonal split photo/white divider with COM cutout text | [Preview](previews/diagonal_cutout_text_divider.jpg) |
-| `nested_diamond_window_divider` | A | `render_nested_diamond_window_divider()` | Pure-OOXML concentric diamond windows using `useBgFill="1"` | [Preview](previews/nested_diamond_window_divider.jpg) |
-| `crescent_photo_cascade` | A | `render_crescent_photo_cascade()` | 4–6 photo crescent arc showcase with reflections | [Preview](previews/crescent_photo_cascade.jpg) |
-| `tilted_mosaic_wall` | A | `render_tilted_mosaic_wall()` | 8–16 photo rotated stepped grid with breathing pocket | [Preview](previews/tilted_mosaic_wall.jpg) |
-| `radial_donut_gallery` | A | `render_radial_donut_gallery()` | 3–6 annular photo sectors + editorial left panel | [Preview](previews/radial_donut_gallery.jpg) |
+| `giant_number_split_divider` | A | `render_giant_number_split_divider()` + `apply_boolean_ops()` | Giant overflowing chapter digit split via PowerPoint COM | — |
+| `diagonal_cutout_text_divider` | A | `render_diagonal_cutout_text_divider()` + `apply_boolean_ops()` | Diagonal split photo/white divider with COM cutout text | — |
+| `nested_diamond_window_divider` | A | `render_nested_diamond_window_divider()` | Pure-OOXML concentric diamond windows using `useBgFill="1"` | — |
+| `crescent_photo_cascade` | A | `render_crescent_photo_cascade()` | 4–6 photo crescent arc showcase with reflections | — |
+| `tilted_mosaic_wall` | A | `render_tilted_mosaic_wall()` | 8–16 photo rotated stepped grid with breathing pocket | — |
+| `radial_donut_gallery` | A | `render_radial_donut_gallery()` | 3–6 annular photo sectors + editorial left panel | — |
 | `interactive_toc_and_nav` | A | `render_interactive_toc_slide()`, `add_interactive_nav_bar()` | Click-to-jump agenda & Morph-tracked nav pill (zero VBA) | [Preview](previews/interactive_toc_and_nav.jpg) |
 | `image_morph_zoom_pair` | A | `render_image_morph_zoom_pair()` | Overview-to-ROI Morph zoom (`detail_image_side="left"\|"right"`) | [Preview](previews/image_morph_zoom_pair.jpg) · [Seq](previews/image_morph_zoom_pair_sequence.jpg) |
 | `morph_card_expand_pair` | A | `render_morph_card_expand_pair()` | 3-card overview expanding via Morph into full detail slide | [Preview](previews/morph_card_expand.jpg) |
 | `morph_parallax_pair` | A | `render_morph_parallax_pair()` | 3-plane depth parallax Morph across adjacent slides | [Preview](previews/morph_parallax_pair.jpg) |
 | `morph_story_sequence` | A | `render_morph_story_sequence()` | 3-slide Morph orb/wave & Bezier motion-path story | [Preview](previews/morph_story_sequence.jpg) |
-| `perspective_3d_wall` | B | `render_perspective_3d_wall()` | 3D `<a:scene3d>` photo wall (desktop PowerPoint only) | [Preview](previews/perspective_3d_wall.jpg) |
+| `perspective_3d_wall` | B | `render_perspective_3d_wall()` | 3D `<a:scene3d>` photo wall (desktop PowerPoint only) | — |
 | `quiz_answer_reveal` | B | `render_quiz_answer_reveal_slide()` | Classroom Q&A click-triggered answer reveal | [Preview](previews/quiz_answer_reveal.jpg) |
-| `hanzi_stroke_order` | B | `render_hanzi_stroke_order_slide()` | **Deprecated** — excluded from formal deliverables | [Preview](previews/hanzi_stroke_order.jpg) |
+| `hanzi_stroke_order` | B | `render_hanzi_stroke_order_slide()` | **Deprecated** — excluded from formal deliverables | — |
 
 **Related**: [SIGNATURES.md](SIGNATURES.md) · [DESIGN_PRINCIPLES.md](DESIGN_PRINCIPLES.md) · [qa_check.py](qa_check.py) · [animation_samples/INDEX.md](animation_samples/INDEX.md)
 
