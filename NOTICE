@@ -40,12 +40,30 @@ Upstream Attribution & Third-Party Notices
    verification test suite (`tests/`), and runnable showcase builders (`examples/`)
    are original work added on top of the baseline.
 
-4. Bundled Example Fixtures, Previews & Runtime External Data
-   - `docs/showcase/*.jpg`, `components/previews/*.jpg`, and
-     `components/animation_samples/previews/*.png` are rendered preview exports
-     of presentations built by this repository's scripts using synthetic /
-     AI-generated demonstration imagery created for these test decks (no
-     third-party stock photography files are redistributed in this repository).
+4. Bundled Example Fixtures, Showcase Previews & Runtime External Data
+   - `docs/showcase/demo_keynote_aura1.jpg` and
+     `docs/showcase/demo_executive_q4.jpg` are rendered previews of presentations
+     built by this repository's scripts using synthetic/AI-generated artwork
+     and native OOXML shapes/charts.
+   - `docs/showcase/demo_culture_gusu.jpg` is a rendered preview incorporating
+     four Wikimedia Commons photographs licensed under CC BY-SA 4.0 (original
+     source photos are not redistributed separately in this repository; this
+     composite preview image is shared under CC BY-SA 4.0):
+     * `File:Masterofnetsgarden_window.JPG` by Kramer1123 (CC BY-SA 4.0)
+     * `File:Lingering_Garden,_Suzhou,_China_(2015)_-_04.jpg` by Another Believer (CC BY-SA 4.0)
+     * `File:Lingering_Garden,_Suzhou,_China_(2015)_-_23.jpg` by Another Believer (CC BY-SA 4.0)
+     * `File:Humble_Administrator's_Garden_Suzhou_November_2017_001.jpg` by King of Hearts (CC BY-SA 4.0)
+   - `docs/showcase/demo_editorial_noon.jpg` is a rendered preview incorporating
+     three photographs under the Unsplash License (original source photos are
+     not redistributed separately in this repository):
+     * Declan Sun — https://unsplash.com/photos/concrete-coffee-counter-with-white-brewing-equipment-XJqp40ozlIE
+     * Declan Sun — https://unsplash.com/photos/cafe-muji-coffee-cups-stacked-on-espresso-machine-ZSp4n-hWM_k
+     * Mustafa Sheikhmouss — https://unsplash.com/photos/cafe-tables-with-woven-chairs-TzBFk5nzAKY
+   - `components/previews/*.jpg` and
+     `components/animation_samples/previews/*.png` are rendered contact-sheet
+     previews of component tests in this repository (visual fixtures used only
+     for component documentation; no standalone third-party stock files are
+     bundled).
    - `examples/assets/` (`industrial_camera/`, `machine_vision_qc/`,
      `water_filter_guide/`) contains synthetic/AI-generated fixture images
      authored specifically to make the layout, cutout, and Morph example scripts
